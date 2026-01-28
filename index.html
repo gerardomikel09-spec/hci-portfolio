@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My HCI Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <h3 id="modalTitle"></h3>
+        <p id="modalText"></p>
+        <button onclick="closeModal()">Close</button>
+    </div>
+</div>
+
+<body>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#activities">Activities</a>
+        <button onclick="toggleDarkMode()">🌙</button>
+    </nav>
+
+    <header class="profile">
+    <img src="profile.jpg" alt="Photo of Michael Rojas" class="profile-img">
+    <h1>Michael G. Rojas Jr.</h1>
+    <p>SBIT-2B | Introduction to HCI</p>
+    </header>
+
+
+    <section id="about">
+        <h2>About Me</h2>
+    <p>
+    I am a BSIT 2nd Year student interested in design, technology, and problem-solving. This
+    portfolio showcases my activities for the Introduction to Human Computer Interaction subject.
+    I am developing skills in Python, networking, and object-oriented programming, and I am a
+    motivated and curious learner.
+    <br>
+    <br>
+    One of my goals is to improve my coding skills and become a web developer. In my free time, I enjoy
+    gaming, music, and sports.
+    </p>
+
+
+    </section>
+
+    <section id="activities">
+    <h2>My Activities</h2>
+
+    <div class="activity" onclick="openModal('Activity #1', 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. In ultrices ex quis tempor pellentesque. Aliquam lacinia nunc eget diam fringilla suscipit. Phasellus et tortor sit amet purus volutpat fringilla eu eget purus. Nulla a risus mauris. Aliquam dictum iaculis interdum. Mauris egestas est mauris, eu convallis ante finibus ac. Quisque pharetra posuere turpis ut varius. Aenean pulvinar in urna at posuere. Phasellus aliquam ligula et pellentesque ultricies.')">
+        <img src="actImg.png" alt="Activity #1">
+        <p>Activity #1</p>
+    </div>
+
+    <div class="activity" onclick="openModal('Activity #2', 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. In ultrices ex quis tempor pellentesque. Aliquam lacinia nunc eget diam fringilla suscipit. Phasellus et tortor sit amet purus volutpat fringilla eu eget purus. Nulla a risus mauris. Aliquam dictum iaculis interdum. Mauris egestas est mauris, eu convallis ante finibus ac. Quisque pharetra posuere turpis ut varius. Aenean pulvinar in urna at posuere. Phasellus aliquam ligula et pellentesque ultricies.')">
+        <img src="actImg.png" alt="Activity #2">
+        <p>Activity #2</p>
+    </div>
+
+    <div class="activity" onclick="openModal('Activity #3', 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. In ultrices ex quis tempor pellentesque. Aliquam lacinia nunc eget diam fringilla suscipit. Phasellus et tortor sit amet purus volutpat fringilla eu eget purus. Nulla a risus mauris. Aliquam dictum iaculis interdum. Mauris egestas est mauris, eu convallis ante finibus ac. Quisque pharetra posuere turpis ut varius. Aenean pulvinar in urna at posuere. Phasellus aliquam ligula et pellentesque ultricies.')">
+        <img src="actImg.png" alt="Activity #3">
+        <p>Activity #3</p>
+    </div>
+    </section>
+
+
+    <footer>
+        <p>© 2026 HCI Portfolio</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
